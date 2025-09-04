@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.appsoma"
+    namespace = "com.example.appcalculo"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.example.appsoma"
+        applicationId = "com.example.appcalculo"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
